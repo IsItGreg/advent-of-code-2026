@@ -1,8 +1,5 @@
 
 
-
-
-
 def part1():
     print("part 1")
     with open('02.txt', 'r') as file:
