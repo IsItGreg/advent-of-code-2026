@@ -47,7 +47,7 @@ def part2(day):
     with open(f"{day}{'x' if test else ''}.txt", 'r') as file:
         data = file.read().split()
         print(data)
-    coords = { 1: (11,20), 2: (10,22), 3: (12,20) } if test else { 1: (47,30), 2: (29,59), 3: (56,35) }
+    # coords = { 1: (11,20), 2: (10,22), 3: (12,20) } if test else { 1: (47,30), 2: (29,59), 3: (56,35) }
 
     mapping: dict[str, set[str]] = {}
     for line in data:
